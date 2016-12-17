@@ -13,3 +13,4 @@ Topics to write about / cover
 - Error handling
 - npm scripts available
 - Database seeding, writing tests
+- File naming & folder layout
