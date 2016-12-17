@@ -15,3 +15,4 @@ Topics to write about / cover
 - Database seeding, writing tests
 - File naming & folder layout
 - Segments, broadcasting strategies
+- Index strategy 
